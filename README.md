@@ -87,11 +87,14 @@ class MainActivity : ComponentActivity() {
 
 The iOS entry point will use **`ComposeUIViewController`**.
 
+
+
 ```java
 fun MainViewController() = ComposeUIViewController {
     App()
 }
 ```
+
 
 This function resides in `iosMain` and allows Swift to launch the shared Compose UI.
 
